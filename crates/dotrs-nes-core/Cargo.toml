@@ -1,0 +1,9 @@
+[package]
+name = "dotrs-nes-core"
+version = "0.1.0"
+edition = "2024"
+license-file = "../../LICENSE"
+
+[dependencies]
+dotrs = { path = "../../../dotrs/crates/dotrs", default-features = false, features = ["fs"] }
+dotrs-audio = { path = "../../../dotrs-audio/crates/dotrs-audio", default-features = false }

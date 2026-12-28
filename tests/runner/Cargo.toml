@@ -1,0 +1,16 @@
+[package]
+name = "dotrs-nes-runner"
+version = "0.1.0"
+edition = "2024"
+license-file = "../../LICENSE"
+
+[[bin]]
+name = "dotrs-nes-runner"
+path = "src/main.rs"
+harness = false
+test = false
+doctest = false
+bench = false
+
+[dependencies]
+dotrs = { path = "../../../dotrs/crates/dotrs", default-features = false, features = ["standalone-runtime", "fs", "process"] }

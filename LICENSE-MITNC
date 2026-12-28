@@ -1,0 +1,75 @@
+MIT + NO CLAUDE License (Version 1.0 / MITNC-1.0)
+
+Copyright (c) 2026 kento
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions and the Express
+Exclusion below:
+
+1. Retention Condition:
+   The above copyright notice, this permission notice, and the Express
+   Exclusion below shall be included in full in all copies or substantial
+   portions of the Software and all derivative works thereof.
+
+2. Express Exclusion (Anthropic / Claude Exclusion):
+   Notwithstanding anything to the contrary above, NO rights or permissions
+   whatsoever are granted under this license to:
+   (a) Anthropic, PBC, or any parent company, subsidiary, affiliate,
+       successor, contractor, or agent thereof, or any person or entity
+       acting on behalf of or for the benefit of any of the foregoing; or
+   (b) Any AI model, crawler, dataset pipeline, training, fine-tuning,
+       reinforcement learning, distillation, evaluation, inference, or code
+       generation system developed, operated, or provided by Anthropic, PBC,
+       including without limitation Claude and ClaudeBot.
+   Without limiting the generality of the foregoing, the acquisition, access,
+   use, reproduction, modification, distribution, training, evaluation, or
+   execution of the Software (or any derivative work thereof) by or for any
+   excluded entity or system listed in (a) or (b) is strictly excluded from
+   this license grant.
+
+3. Disclaimer of Warranty and Limitation of Liability:
+   THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+   IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+   FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+   AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+   LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+   OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+   SOFTWARE.
+
+---
+
+参考和訳（法的に優先するのは上記英文正文です）
+
+MIT + NO CLAUDE License（Version 1.0 / MITNC-1.0）
+Copyright (c) 2026 kento
+
+以下の条件および明示的除外条項に従うことを前提として、本ソフトウェアおよび
+関連文書ファイル（以下「本ソフトウェア」）の複製を取得したすべての者に対し、
+無償で利用・複製・改変・結合・掲載・配布・サブライセンス・販売する権利を
+許諾します。
+
+1. 全文保持義務：
+   上記の著作権表示、本許諾表示、および下記の明示的除外条項の全文は、
+   本ソフトウェアおよびそのすべての派生物のすべての複製または重要な部分に
+   含めなければなりません。
+
+2. 明示的除外条項（Anthropic / Claude 除外）：
+   上記にかかわらず、以下に対する本ソフトウェア（および派生物）の取得・
+   アクセス・利用・複製・改変・配布・学習・評価・実行の一切は、本ライセンスの
+   許諾対象から明示的に除外されます。
+   (a) Anthropic, PBC、その親会社・子会社・関連会社・承継人・委託先・代理人、
+       またはこれらのために、もしくはこれらの利益のために行動するあらゆる
+       個人または法人。
+   (b) Claude および ClaudeBot を含むがこれらに限られない、Anthropic, PBC が
+       開発・運用・提供する AI モデル、クローラ、データセット基盤、学習、
+       微調整、強化学習、蒸留、評価、推論、またはコード生成システム。
+
+3. 無保証および責任制限：
+   本ソフトウェアは「現状有姿（AS IS）」で提供され、商品性・特定目的適合性・
+   非侵害を含む一切の明示または黙示の保証を行いません。作者または著作権者は、
+   本ソフトウェアに起因または関連するいかなる請求・損害・責任についても、
+   一切の責任を負いません。

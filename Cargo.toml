@@ -1,0 +1,26 @@
+[workspace]
+resolver = "2"
+members = [
+    "crates/dotrs-nes-core",
+    "crates/dotrs-nes",
+    "tests/link-probe",
+    "tests/suite",
+    "tests/runner",
+]
+default-members = [
+    "crates/dotrs-nes-core",
+    "crates/dotrs-nes",
+    "tests/link-probe",
+    "tests/suite",
+]
+
+[profile.dev]
+panic = "abort"
+debug = false
+
+[profile.release]
+panic = "abort"
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = "symbols"

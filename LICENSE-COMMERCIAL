@@ -1,0 +1,31 @@
+Commercial License Information / 個別商用ライセンス案内
+
+Copyright (c) 2026 kento
+
+If you wish to use, modify, redistribute, or embed dotrs-nes under terms
+other than MIT + NO CLAUDE License (MITNC-1.0)—including but not limited to:
+
+- Use by organizations or systems excluded under MITNC-1.0; or
+- Commercial or proprietary distribution without the non-OSI exclusion clause
+  or downstream retention obligations of MITNC-1.0;
+
+you must enter into an individual commercial license agreement with the
+copyright holder.
+
+Inquiry Channels (no personal email addresses are listed here):
+- Repository: https://github.com/fsharper187/dotrs-nes
+- Owner Account: https://github.com/fsharper187
+
+---
+
+本ソフトウェア（dotrs-nes）を MIT + NO CLAUDE License（MITNC-1.0）以外の
+条件で利用・改変・再配布・組み込みたい場合は、著作権者との個別商用ライセンス
+契約が必要です。具体的には以下が対象となります。
+
+- MITNC-1.0 の除外対象に該当する組織・用途・システムでの利用
+- 非 OSI 条項および下流再配布時の除外条項保持義務を回避した、商用または
+  プロプライエタリ製品への組み込み・配布
+
+問い合わせ窓口：
+- リポジトリ：https://github.com/fsharper187/dotrs-nes
+- オーナーアカウント：https://github.com/fsharper187

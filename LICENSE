@@ -1,0 +1,36 @@
+Dual License Selection Notice (MITNC-1.0 OR Commercial)
+
+Copyright (c) 2026 kento
+
+This software ("dotrs-nes") is dual-licensed under your choice of either:
+
+1. MIT + NO CLAUDE License (Version 1.0 / MITNC-1.0)
+   See LICENSE-MITNC for the complete terms and conditions.
+
+2. Individual Commercial License
+   See LICENSE-COMMERCIAL for licensing inquiries and terms.
+
+Note: This software is NOT offered under the standard MIT License.
+If your organization, use case, or downstream distribution falls within the
+exclusions of MITNC-1.0, or if you wish to incorporate this software into
+proprietary software without the non-OSI exclusion clause or downstream
+retention obligation of MITNC-1.0, you must obtain an individual commercial
+license under LICENSE-COMMERCIAL.
+
+---
+
+デュアルライセンス選択規約（MITNC-1.0 OR Commercial）
+
+本ソフトウェア（dotrs-nes）は、以下のいずれかのライセンスを選択して利用できる
+デュアルライセンスで提供されます。
+
+1. MIT + NO CLAUDE License（Version 1.0 / MITNC-1.0）
+   全文は LICENSE-MITNC を参照してください。
+
+2. 個別商用ライセンス
+   契約および問い合わせ手順は LICENSE-COMMERCIAL を参照してください。
+
+注意：本ソフトウェアは標準 MIT ライセンスでは提供されません。
+MITNC-1.0 の除外対象となる組織・用途に該当する場合、または非 OSI 条項および
+下流再配布時の除外条項保持義務を回避してプロプライエタリ製品へ組み込みたい
+法人・団体等は、LICENSE-COMMERCIAL に基づく個別商用ライセンス契約が必要です。

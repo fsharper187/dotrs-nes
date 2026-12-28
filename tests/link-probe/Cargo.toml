@@ -1,0 +1,14 @@
+[package]
+name = "dotrs-nes-link-probe"
+version = "0.1.0"
+edition = "2024"
+license-file = "../../LICENSE"
+
+[lib]
+crate-type = ["cdylib"]
+
+[dependencies]
+dotrs = { path = "../../../dotrs/crates/dotrs", default-features = false, features = ["standalone-runtime", "fs"] }
+dotrs-audio = { path = "../../../dotrs-audio/crates/dotrs-audio", default-features = false }
+dotrs-audio-pal = { path = "../../../dotrs-audio/crates/dotrs-audio-pal", default-features = false, features = ["cdylib-probe"] }
+dotrs-nes-core = { path = "../../crates/dotrs-nes-core", default-features = false }
